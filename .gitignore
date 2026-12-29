@@ -1,0 +1,23 @@
+# Godot 4 editor cache / imported resources — regenerated on first open
+.godot/
+*.import
+
+# Local Godot runtime (153 MB binary, download separately: Godot 4.8-stable win64)
+tools/godot/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Logs (kept in the repo only as logs/*.json report evidence)
+*.log
+logs/*.log
+shot_run.log
+logs/selftest.log
+logs/shot_run.log
+logs/probe_audio.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.tmp

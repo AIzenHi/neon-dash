@@ -1,0 +1,438 @@
+{
+ "target_peak_db": -1.5,
+ "items": [
+  {
+   "hero": "blaze",
+   "event": "finish_lose",
+   "raw_sec": 5.92,
+   "sec": 4.85,
+   "peak_db": -1.5,
+   "rms_db": -17.21,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "finish_win",
+   "raw_sec": 4.16,
+   "sec": 4.16,
+   "peak_db": -1.5,
+   "rms_db": -17.56,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "hit",
+   "raw_sec": 4.16,
+   "sec": 3.585,
+   "peak_db": -1.5,
+   "rms_db": -15.03,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "overtake",
+   "raw_sec": 3.28,
+   "sec": 3.27,
+   "peak_db": -1.5,
+   "rms_db": -16.09,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "overtaken",
+   "raw_sec": 3.52,
+   "sec": 3.515,
+   "peak_db": -1.5,
+   "rms_db": -20.08,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "perfect",
+   "raw_sec": 3.28,
+   "sec": 3.275,
+   "peak_db": -1.5,
+   "rms_db": -16.48,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "select",
+   "raw_sec": 4.72,
+   "sec": 4.715,
+   "peak_db": -1.5,
+   "rms_db": -16.91,
+   "ok": true
+  },
+  {
+   "hero": "blaze",
+   "event": "start",
+   "raw_sec": 4.08,
+   "sec": 4.075,
+   "peak_db": -1.5,
+   "rms_db": -18.31,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "finish_lose",
+   "raw_sec": 4.88,
+   "sec": 4.87,
+   "peak_db": -1.5,
+   "rms_db": -18.78,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "finish_win",
+   "raw_sec": 4.56,
+   "sec": 4.55,
+   "peak_db": -1.5,
+   "rms_db": -17.82,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "hit",
+   "raw_sec": 3.92,
+   "sec": 3.905,
+   "peak_db": -1.5,
+   "rms_db": -20.2,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "overtake",
+   "raw_sec": 3.52,
+   "sec": 3.515,
+   "peak_db": -1.5,
+   "rms_db": -19.14,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "overtaken",
+   "raw_sec": 4.16,
+   "sec": 4.155,
+   "peak_db": -1.5,
+   "rms_db": -18.27,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "perfect",
+   "raw_sec": 3.2,
+   "sec": 3.15,
+   "peak_db": -1.5,
+   "rms_db": -19.52,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "select",
+   "raw_sec": 4.08,
+   "sec": 4.045,
+   "peak_db": -1.5,
+   "rms_db": -18.9,
+   "ok": true
+  },
+  {
+   "hero": "echo",
+   "event": "start",
+   "raw_sec": 4.16,
+   "sec": 4.16,
+   "peak_db": -1.5,
+   "rms_db": -20.93,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "finish_lose",
+   "raw_sec": 4.64,
+   "sec": 4.64,
+   "peak_db": -1.5,
+   "rms_db": -16.84,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "finish_win",
+   "raw_sec": 3.76,
+   "sec": 3.665,
+   "peak_db": -1.5,
+   "rms_db": -20.19,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "hit",
+   "raw_sec": 1.44,
+   "sec": 1.435,
+   "peak_db": -1.5,
+   "rms_db": -14.73,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "overtake",
+   "raw_sec": 2.8,
+   "sec": 2.8,
+   "peak_db": -1.5,
+   "rms_db": -14.09,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "overtaken",
+   "raw_sec": 2.88,
+   "sec": 2.88,
+   "peak_db": -1.5,
+   "rms_db": -15.31,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "perfect",
+   "raw_sec": 3.28,
+   "sec": 3.23,
+   "peak_db": -1.5,
+   "rms_db": -15.73,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "select",
+   "raw_sec": 3.52,
+   "sec": 3.505,
+   "peak_db": -1.5,
+   "rms_db": -18.37,
+   "ok": true
+  },
+  {
+   "hero": "luna",
+   "event": "start",
+   "raw_sec": 3.44,
+   "sec": 3.385,
+   "peak_db": -1.5,
+   "rms_db": -17.07,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "finish_lose",
+   "raw_sec": 4.4,
+   "sec": 4.4,
+   "peak_db": -1.5,
+   "rms_db": -17.73,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "finish_win",
+   "raw_sec": 3.92,
+   "sec": 3.605,
+   "peak_db": -1.5,
+   "rms_db": -18.74,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "hit",
+   "raw_sec": 3.36,
+   "sec": 3.36,
+   "peak_db": -1.5,
+   "rms_db": -16.35,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "overtake",
+   "raw_sec": 3.36,
+   "sec": 2.73,
+   "peak_db": -1.5,
+   "rms_db": -16.33,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "overtaken",
+   "raw_sec": 3.6,
+   "sec": 3.59,
+   "peak_db": -1.5,
+   "rms_db": -15.06,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "perfect",
+   "raw_sec": 3.92,
+   "sec": 3.92,
+   "peak_db": -1.5,
+   "rms_db": -15.44,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "select",
+   "raw_sec": 3.6,
+   "sec": 3.6,
+   "peak_db": -1.5,
+   "rms_db": -18.65,
+   "ok": true
+  },
+  {
+   "hero": "mira",
+   "event": "start",
+   "raw_sec": 2.64,
+   "sec": 2.635,
+   "peak_db": -1.5,
+   "rms_db": -15.55,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "finish_lose",
+   "raw_sec": 3.6,
+   "sec": 3.53,
+   "peak_db": -1.5,
+   "rms_db": -20.78,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "finish_win",
+   "raw_sec": 3.6,
+   "sec": 3.6,
+   "peak_db": -1.5,
+   "rms_db": -15.78,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "hit",
+   "raw_sec": 1.92,
+   "sec": 1.915,
+   "peak_db": -1.5,
+   "rms_db": -14.82,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "overtake",
+   "raw_sec": 2.16,
+   "sec": 2.155,
+   "peak_db": -1.5,
+   "rms_db": -16.32,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "overtaken",
+   "raw_sec": 4.16,
+   "sec": 4.065,
+   "peak_db": -1.5,
+   "rms_db": -17.83,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "perfect",
+   "raw_sec": 2.48,
+   "sec": 2.37,
+   "peak_db": -1.5,
+   "rms_db": -14.54,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "select",
+   "raw_sec": 4.16,
+   "sec": 4.145,
+   "peak_db": -1.5,
+   "rms_db": -19.25,
+   "ok": true
+  },
+  {
+   "hero": "nova",
+   "event": "start",
+   "raw_sec": 3.36,
+   "sec": 3.36,
+   "peak_db": -1.5,
+   "rms_db": -17.19,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "finish_lose",
+   "raw_sec": 4.64,
+   "sec": 4.635,
+   "peak_db": -1.5,
+   "rms_db": -21.27,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "finish_win",
+   "raw_sec": 4.0,
+   "sec": 4.0,
+   "peak_db": -1.5,
+   "rms_db": -15.58,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "hit",
+   "raw_sec": 2.88,
+   "sec": 2.51,
+   "peak_db": -1.5,
+   "rms_db": -17.73,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "overtake",
+   "raw_sec": 3.28,
+   "sec": 2.93,
+   "peak_db": -1.5,
+   "rms_db": -20.32,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "overtaken",
+   "raw_sec": 4.16,
+   "sec": 4.16,
+   "peak_db": -1.5,
+   "rms_db": -16.94,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "perfect",
+   "raw_sec": 3.12,
+   "sec": 2.73,
+   "peak_db": -1.5,
+   "rms_db": -18.46,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "select",
+   "raw_sec": 4.24,
+   "sec": 4.24,
+   "peak_db": -1.5,
+   "rms_db": -18.64,
+   "ok": true
+  },
+  {
+   "hero": "volt",
+   "event": "start",
+   "raw_sec": 4.32,
+   "sec": 4.315,
+   "peak_db": -1.5,
+   "rms_db": -19.59,
+   "ok": true
+  }
+ ],
+ "bad": []
+}

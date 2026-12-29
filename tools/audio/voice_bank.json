@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "note": "Neon Dash M1 角色语音台词库（6 角色 × 8 事件 = 48 条）。text 同时是 TTS 朗读稿与字幕文本（字幕与语音一致）。声线复用构建机 Breeze voices 目录下现成 gw_* clone（仅供本机个人游玩，请勿单独对外分发或商用）。",
+  "voices": {
+    "nova": {"voice": "gw_gpt", "tone": "声线：成熟干净的中音女声，从容笃定，逻辑重音清晰，像靠谱的大姐头。"},
+    "mira": {"voice": "gw_gemini", "tone": "声线：机灵顽皮的猫系少女音，音高偏高、字头轻巧、短句带弹性，笑意藏在声音里。"},
+    "blaze": {"voice": "gw_ds", "tone": "声线：清亮甜软、带一点奶气的少女音，冲劲十足，尾音上扬带憨憨的笑意。"},
+    "luna": {"voice": "gw_kimi", "tone": "声线：清澈柔软、带书卷气的少女声，轻声细语却坚定，句尾轻柔。"},
+    "volt": {"voice": "gw_glm", "tone": "声线：清亮利落、带一点少年气的年轻女声，语速中等，句尾收得干净，冷静里带点中二自信。"},
+    "echo": {"voice": "gw_claude", "tone": "声线：清冷克制、字字清晰的年轻女声，有条理、不外露，偶尔透出一点温柔。"}
+  },
+  "events": {
+    "select": "角色登场语音：元气、自信、有记忆点，像游戏角色出场台词，语气上扬，语速稍快。",
+    "start": "起跑台词：短促有力、充满冲劲，像发令枪响的瞬间。",
+    "overtake": "超车台词：得意、兴奋、语气上扬，短句干脆。",
+    "overtaken": "被超车台词：不服气、有点着急但不认输，短句。",
+    "hit": "受击台词：吃痛、惊呼，带一点委屈或火气，短促。",
+    "perfect": "完美操作台词：惊喜、赞叹，语速快，句尾上扬。",
+    "finish_win": "冲线夺冠台词：欢呼、激动、骄傲，一句说完就收。",
+    "finish_lose": "冲线落后台词：有点失落但不气馁，带点不服或自我打气，收得干净。"
+  },
+  "lines": [
+    {"hero": "nova", "event": "select", "text": "诺瓦就位。稳稳地，把冠军接住。"},
+    {"hero": "nova", "event": "start", "text": "起跑！跟着我的节奏，稳稳向前。"},
+    {"hero": "nova", "event": "overtake", "text": "超车成功，节奏正好。"},
+    {"hero": "nova", "event": "overtaken", "text": "被超过了？没关系，我按自己的节奏追回来。"},
+    {"hero": "nova", "event": "hit", "text": "失误一次，节奏还在。"},
+    {"hero": "nova", "event": "perfect", "text": "完美！每一个节拍都刚刚好。"},
+    {"hero": "nova", "event": "finish_win", "text": "冲线！第一名，稳稳地接住了。"},
+    {"hero": "nova", "event": "finish_lose", "text": "冲线。差距我记下了，下一局再追。"},
+
+    {"hero": "mira", "event": "select", "text": "米拉登场！再高的栏也拦不住我喵。"},
+    {"hero": "mira", "event": "start", "text": "出发啦！看我用跳跃飞过去喵！"},
+    {"hero": "mira", "event": "overtake", "text": "轻轻一跃，就超过去啦喵！"},
+    {"hero": "mira", "event": "overtaken", "text": "呜，被超了，本喵马上追回来！"},
+    {"hero": "mira", "event": "hit", "text": "哎呀！撞到了啦，气鼓鼓！"},
+    {"hero": "mira", "event": "perfect", "text": "完美！本喵的猫步，可是极其精准的喵！"},
+    {"hero": "mira", "event": "finish_win", "text": "冲线第一！哈基米，本喵赢定啦！"},
+    {"hero": "mira", "event": "finish_lose", "text": "哼，就差一点点喵，下次绝对不让你赢！"},
+
+    {"hero": "blaze", "event": "select", "text": "布雷兹点火！双涡轮全开，极速狂飙啦！"},
+    {"hero": "blaze", "event": "start", "text": "轰，出发！看我把赛道烧成一条火线！"},
+    {"hero": "blaze", "event": "overtake", "text": "涡轮加速，呼地一下就超过你啦！"},
+    {"hero": "blaze", "event": "overtaken", "text": "被超了？火气上来了，看我追回去！"},
+    {"hero": "blaze", "event": "hit", "text": "哎呀，好痛！火焰头冠都撞歪啦！"},
+    {"hero": "blaze", "event": "perfect", "text": "太完美了！这一跳，火候刚刚好！"},
+    {"hero": "blaze", "event": "finish_win", "text": "冲线！全场最快，第一名就是我！"},
+    {"hero": "blaze", "event": "finish_lose", "text": "可恶，就差一口涡轮的力气，下次烧穿终点！"},
+
+    {"hero": "luna", "event": "select", "text": "露娜，以月光之名出战。星星会为我指路。"},
+    {"hero": "luna", "event": "start", "text": "起跑。月色正好，随我一起追星星吧。"},
+    {"hero": "luna", "event": "overtake", "text": "轻轻越过，星辉又近了一步。"},
+    {"hero": "luna", "event": "overtaken", "text": "没关系，月光会照着我追回去的。"},
+    {"hero": "luna", "event": "hit", "text": "啊，星星掉了一颗。"},
+    {"hero": "luna", "event": "perfect", "text": "完美。像流星划过夜空一样漂亮。"},
+    {"hero": "luna", "event": "finish_win", "text": "冲线！我收集到了今晚最亮的那颗星。"},
+    {"hero": "luna", "event": "finish_lose", "text": "冲线。月亮也有阴晴圆缺，下次再来。"},
+
+    {"hero": "volt", "event": "select", "text": "伏特上线！电量满格，起步就领先。"},
+    {"hero": "volt", "event": "start", "text": "雷霆启动！起步这一下，就是最优解！"},
+    {"hero": "volt", "event": "overtake", "text": "闪电超车，干脆利落！"},
+    {"hero": "volt", "event": "overtaken", "text": "被反超了？看来得再充一格电！"},
+    {"hero": "volt", "event": "hit", "text": "触电了！天线都歪了！"},
+    {"hero": "volt", "event": "perfect", "text": "完美！精准得像一道闪电！"},
+    {"hero": "volt", "event": "finish_win", "text": "冲线第一！雷霆爆发，最优解达成！"},
+    {"hero": "volt", "event": "finish_lose", "text": "差一点。电量还够，下一局再爆发！"},
+
+    {"hero": "echo", "event": "select", "text": "艾可，声波护盾就绪。稳一点，走到最后。"},
+    {"hero": "echo", "event": "start", "text": "起跑。别急，稳健也是一种速度。"},
+    {"hero": "echo", "event": "overtake", "text": "超过你了。稳扎稳打，照样领先。"},
+    {"hero": "echo", "event": "overtaken", "text": "被超了。没关系，我按自己的节奏来。"},
+    {"hero": "echo", "event": "hit", "text": "撞到了。下次会更稳。"},
+    {"hero": "echo", "event": "perfect", "text": "完美。这个动作，我确定。"},
+    {"hero": "echo", "event": "finish_win", "text": "冲线。第一名，稳扎稳打的结果。"},
+    {"hero": "echo", "event": "finish_lose", "text": "冲线。差距不大，值得归档，下次再改。"}
+  ]
+}

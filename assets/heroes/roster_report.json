@@ -1,0 +1,473 @@
+[
+  {
+    "id": "mira",
+    "name": "Mira",
+    "file": "mira.glb",
+    "path": "assets/heroes/mira.glb",
+    "size_bytes": 549812,
+    "blender": {
+      "vertices": 8982,
+      "tris": 17428,
+      "materials": [
+        "MiraMain",
+        "MiraWhite",
+        "MiraGrey",
+        "MiraGlow",
+        "MiraDark",
+        "MiraVisor",
+        "MiraSpark",
+        "MiraAccentGlow"
+      ],
+      "emissive_materials": [
+        "MiraGlow",
+        "MiraSpark",
+        "MiraAccentGlow"
+      ],
+      "bbox_min": [
+        -0.4228,
+        -0.2165,
+        0.0
+      ],
+      "bbox_max": [
+        0.4228,
+        0.4071,
+        1.32
+      ],
+      "bbox_size": [
+        0.8456,
+        0.6236,
+        1.32
+      ]
+    },
+    "glb": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 549812,
+      "actual_length": 549812,
+      "nodes": [
+        "Mira"
+      ],
+      "mesh_count": 1,
+      "primitive_count": 8,
+      "materials_count": 8,
+      "materials": [
+        "MiraMain",
+        "MiraWhite",
+        "MiraGrey",
+        "MiraGlow",
+        "MiraDark",
+        "MiraVisor",
+        "MiraSpark",
+        "MiraAccentGlow"
+      ],
+      "emissive_materials": [
+        "MiraGlow",
+        "MiraSpark",
+        "MiraAccentGlow"
+      ],
+      "total_triangles": 17428,
+      "gltf_bbox_min": [
+        -0.4228,
+        0,
+        -0.4071
+      ],
+      "gltf_bbox_max": [
+        0.4228,
+        1.32,
+        0.2165
+      ],
+      "gltf_bbox_size_xyz": [
+        0.8456,
+        1.32,
+        0.6236
+      ]
+    },
+    "checks": {
+      "exists": true,
+      "magic_ok": true,
+      "height_ok": true,
+      "feet_y0": true,
+      "tris_ok": true,
+      "emissive_present": true,
+      "front_plus_z": true
+    }
+  },
+  {
+    "id": "blaze",
+    "name": "Blaze",
+    "file": "blaze.glb",
+    "path": "assets/heroes/blaze.glb",
+    "size_bytes": 560436,
+    "blender": {
+      "vertices": 9088,
+      "tris": 17728,
+      "materials": [
+        "BlazeMain",
+        "BlazeWhite",
+        "BlazeGrey",
+        "BlazeGlow",
+        "BlazeDark",
+        "BlazeVisor",
+        "BlazeSpark",
+        "BlazeAccentGlow",
+        "BlazeAccent"
+      ],
+      "emissive_materials": [
+        "BlazeGlow",
+        "BlazeSpark",
+        "BlazeAccentGlow"
+      ],
+      "bbox_min": [
+        -0.4508,
+        -0.2213,
+        0.0
+      ],
+      "bbox_max": [
+        0.4508,
+        0.6037,
+        1.3
+      ],
+      "bbox_size": [
+        0.9016,
+        0.825,
+        1.3
+      ]
+    },
+    "glb": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 560436,
+      "actual_length": 560436,
+      "nodes": [
+        "Blaze"
+      ],
+      "mesh_count": 1,
+      "primitive_count": 9,
+      "materials_count": 9,
+      "materials": [
+        "BlazeMain",
+        "BlazeWhite",
+        "BlazeGrey",
+        "BlazeGlow",
+        "BlazeDark",
+        "BlazeVisor",
+        "BlazeSpark",
+        "BlazeAccentGlow",
+        "BlazeAccent"
+      ],
+      "emissive_materials": [
+        "BlazeGlow",
+        "BlazeSpark",
+        "BlazeAccentGlow"
+      ],
+      "total_triangles": 17728,
+      "gltf_bbox_min": [
+        -0.4508,
+        0,
+        -0.6037
+      ],
+      "gltf_bbox_max": [
+        0.4508,
+        1.3,
+        0.2213
+      ],
+      "gltf_bbox_size_xyz": [
+        0.9016,
+        1.3,
+        0.825
+      ]
+    },
+    "checks": {
+      "exists": true,
+      "magic_ok": true,
+      "height_ok": true,
+      "feet_y0": true,
+      "tris_ok": true,
+      "emissive_present": true,
+      "front_plus_z": true
+    }
+  },
+  {
+    "id": "luna",
+    "name": "Luna",
+    "file": "luna.glb",
+    "path": "assets/heroes/luna.glb",
+    "size_bytes": 530316,
+    "blender": {
+      "vertices": 8910,
+      "tris": 17432,
+      "materials": [
+        "LunaMain",
+        "LunaWhite",
+        "LunaAccent",
+        "LunaGlow",
+        "LunaDark",
+        "LunaGrey",
+        "LunaVisor",
+        "LunaSpark",
+        "LunaAccentGlow"
+      ],
+      "emissive_materials": [
+        "LunaGlow",
+        "LunaSpark",
+        "LunaAccentGlow"
+      ],
+      "bbox_min": [
+        -0.4446,
+        -0.2677,
+        0.0
+      ],
+      "bbox_max": [
+        0.6926,
+        0.4242,
+        1.32
+      ],
+      "bbox_size": [
+        1.1372,
+        0.6919,
+        1.32
+      ]
+    },
+    "glb": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 530316,
+      "actual_length": 530316,
+      "nodes": [
+        "Luna"
+      ],
+      "mesh_count": 1,
+      "primitive_count": 9,
+      "materials_count": 9,
+      "materials": [
+        "LunaMain",
+        "LunaWhite",
+        "LunaAccent",
+        "LunaGlow",
+        "LunaDark",
+        "LunaGrey",
+        "LunaVisor",
+        "LunaSpark",
+        "LunaAccentGlow"
+      ],
+      "emissive_materials": [
+        "LunaGlow",
+        "LunaSpark",
+        "LunaAccentGlow"
+      ],
+      "total_triangles": 17432,
+      "gltf_bbox_min": [
+        -0.4446,
+        0,
+        -0.4242
+      ],
+      "gltf_bbox_max": [
+        0.6926,
+        1.32,
+        0.2677
+      ],
+      "gltf_bbox_size_xyz": [
+        1.1372,
+        1.32,
+        0.6919
+      ]
+    },
+    "checks": {
+      "exists": true,
+      "magic_ok": true,
+      "height_ok": true,
+      "feet_y0": true,
+      "tris_ok": true,
+      "emissive_present": true,
+      "front_plus_z": true
+    }
+  },
+  {
+    "id": "volt",
+    "name": "Volt",
+    "file": "volt.glb",
+    "path": "assets/heroes/volt.glb",
+    "size_bytes": 536916,
+    "blender": {
+      "vertices": 8876,
+      "tris": 17292,
+      "materials": [
+        "VoltMain",
+        "VoltWhite",
+        "VoltGrey",
+        "VoltGlow",
+        "VoltDark",
+        "VoltVisor",
+        "VoltSpark",
+        "VoltAccentGlow",
+        "VoltAccent"
+      ],
+      "emissive_materials": [
+        "VoltGlow",
+        "VoltSpark",
+        "VoltAccentGlow"
+      ],
+      "bbox_min": [
+        -0.4643,
+        -0.2394,
+        0.0
+      ],
+      "bbox_max": [
+        0.4643,
+        0.2883,
+        1.27
+      ],
+      "bbox_size": [
+        0.9285,
+        0.5277,
+        1.27
+      ]
+    },
+    "glb": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 536916,
+      "actual_length": 536916,
+      "nodes": [
+        "Volt"
+      ],
+      "mesh_count": 1,
+      "primitive_count": 9,
+      "materials_count": 9,
+      "materials": [
+        "VoltMain",
+        "VoltWhite",
+        "VoltGrey",
+        "VoltGlow",
+        "VoltDark",
+        "VoltVisor",
+        "VoltSpark",
+        "VoltAccentGlow",
+        "VoltAccent"
+      ],
+      "emissive_materials": [
+        "VoltGlow",
+        "VoltSpark",
+        "VoltAccentGlow"
+      ],
+      "total_triangles": 17292,
+      "gltf_bbox_min": [
+        -0.4643,
+        0,
+        -0.2883
+      ],
+      "gltf_bbox_max": [
+        0.4643,
+        1.27,
+        0.2394
+      ],
+      "gltf_bbox_size_xyz": [
+        0.9285,
+        1.27,
+        0.5277
+      ]
+    },
+    "checks": {
+      "exists": true,
+      "magic_ok": true,
+      "height_ok": true,
+      "feet_y0": true,
+      "tris_ok": true,
+      "emissive_present": true,
+      "front_plus_z": true
+    }
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "file": "echo.glb",
+    "path": "assets/heroes/echo.glb",
+    "size_bytes": 557084,
+    "blender": {
+      "vertices": 8958,
+      "tris": 17452,
+      "materials": [
+        "EchoMain",
+        "EchoWhite",
+        "EchoGrey",
+        "EchoGlow",
+        "EchoDark",
+        "EchoVisor",
+        "EchoSpark",
+        "EchoAccentGlow"
+      ],
+      "emissive_materials": [
+        "EchoGlow",
+        "EchoSpark",
+        "EchoAccentGlow"
+      ],
+      "bbox_min": [
+        -0.4466,
+        -0.245,
+        0.0
+      ],
+      "bbox_max": [
+        0.4466,
+        0.2857,
+        1.3
+      ],
+      "bbox_size": [
+        0.8933,
+        0.5307,
+        1.3
+      ]
+    },
+    "glb": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 557084,
+      "actual_length": 557084,
+      "nodes": [
+        "Echo"
+      ],
+      "mesh_count": 1,
+      "primitive_count": 8,
+      "materials_count": 8,
+      "materials": [
+        "EchoMain",
+        "EchoWhite",
+        "EchoGrey",
+        "EchoGlow",
+        "EchoDark",
+        "EchoVisor",
+        "EchoSpark",
+        "EchoAccentGlow"
+      ],
+      "emissive_materials": [
+        "EchoGlow",
+        "EchoSpark",
+        "EchoAccentGlow"
+      ],
+      "total_triangles": 17452,
+      "gltf_bbox_min": [
+        -0.4466,
+        0,
+        -0.2857
+      ],
+      "gltf_bbox_max": [
+        0.4466,
+        1.3,
+        0.245
+      ],
+      "gltf_bbox_size_xyz": [
+        0.8933,
+        1.3,
+        0.5307
+      ]
+    },
+    "checks": {
+      "exists": true,
+      "magic_ok": true,
+      "height_ok": true,
+      "feet_y0": true,
+      "tris_ok": true,
+      "emissive_present": true,
+      "front_plus_z": true
+    }
+  }
+]

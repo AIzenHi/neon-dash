@@ -1,0 +1,174 @@
+{
+ "bgm": [
+  {
+   "file": "neon_dash_bgm.ogg",
+   "kind": "bgm",
+   "before_i": -16.01,
+   "before_tp": -3.43,
+   "after_i": -14.04,
+   "after_tp": -1.5,
+   "dur_before": 27.826,
+   "dur_after": 27.826,
+   "size": 504232
+  },
+  {
+   "file": "neon_dash_bgm_sector2.ogg",
+   "kind": "bgm",
+   "before_i": -17.21,
+   "before_tp": -3.12,
+   "after_i": -13.92,
+   "after_tp": -0.74,
+   "dur_before": 27.826,
+   "dur_after": 27.9,
+   "size": 545103
+  },
+  {
+   "file": "neon_dash_bgm_sector3.ogg",
+   "kind": "bgm",
+   "before_i": -16.12,
+   "before_tp": -2.79,
+   "after_i": -13.96,
+   "after_tp": -0.67,
+   "dur_before": 27.826,
+   "dur_after": 27.9,
+   "size": 534181
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boost.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -19.7,
+   "size": 214558
+  },
+  {
+   "file": "coin.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -9.6,
+   "size": 101818
+  },
+  {
+   "file": "dash.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -17.6,
+   "size": 97494
+  },
+  {
+   "file": "double_jump.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -19.3,
+   "size": 135974
+  },
+  {
+   "file": "finish.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -17.6,
+   "size": 199090
+  },
+  {
+   "file": "ghost.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -24.3,
+   "size": 268722
+  },
+  {
+   "file": "hit.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -15.3,
+   "size": 111906
+  },
+  {
+   "file": "jump.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -16.1,
+   "size": 58790
+  },
+  {
+   "file": "magnet.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -13.9,
+   "size": 184566
+  },
+  {
+   "file": "mode_switch.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -17.3,
+   "size": 60518
+  },
+  {
+   "file": "perfect.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -19.2,
+   "size": 201546
+  },
+  {
+   "file": "record.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -17.8,
+   "size": 243006
+  },
+  {
+   "file": "shield_break.wav",
+   "kind": "sfx",
+   "before_peak": -1.5,
+   "gain_db": 0.0,
+   "after_peak": -1.5,
+   "after_mean": -20.6,
+   "size": 138870
+  },
+  {
+   "file": "slide.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -20.7,
+   "size": 73274
+  },
+  {
+   "file": "start.wav",
+   "kind": "sfx",
+   "before_peak": -2.0,
+   "gain_db": 0.5,
+   "after_peak": -1.5,
+   "after_mean": -21.3,
+   "size": 98206
+  }
+ ]
+}
