@@ -1,6 +1,8 @@
 # Godot 4 editor cache / imported resources — regenerated on first open
 .godot/
 *.import
+# Godot 4.4+ auto-generated UID sidecar files (regenerated on import; not needed on main)
+*.uid
 
 # Local Godot runtime (153 MB binary, download separately: Godot 4.8-stable win64)
 tools/godot/
