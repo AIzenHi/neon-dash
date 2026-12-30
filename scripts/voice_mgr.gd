@@ -106,8 +106,12 @@ func load_stream(hero_id: String, event: String) -> AudioStream:
 	var path: String = Cfg.voice_rel_path(hero_id, event)
 	if FileAccess.file_exists(path):
 		st = AudioStreamWAV.load_from_file(path)
-		if st == null:
-			push_error("Neon Dash: failed to load voice %s" % path)
+	if st == null and ResourceLoader.exists(path):
+		var res: Resource = load(path)
+		if res is AudioStreamWAV:
+			st = res as AudioStreamWAV
+	if st == null:
+		push_error("Neon Dash: failed to load voice %s" % path)
 	cache[key] = st
 	return st
 

@@ -294,16 +294,25 @@ func _exit_tree() -> void:
 func _load_glb(path: String) -> Node:
 	if _asset_cache.has(path):
 		return _asset_cache[path]
-	var doc := GLTFDocument.new()
-	var st := GLTFState.new()
-	var err: int = doc.append_from_file(path, st)
-	if err != OK:
-		push_error("Neon Dash: failed to load GLB %s (err=%d)" % [path, err])
-		_asset_cache[path] = null
-		return null
-	var scene: Node = doc.generate_scene(st)
+	var scene: Node = null
+	var err: int = ERR_FILE_NOT_FOUND
+	# Desktop: read the raw .glb at runtime (no import step needed).
+	# Web / exported PCK: the raw .glb is not in the pack — use the imported scene.
+	if FileAccess.file_exists(path):
+		var doc := GLTFDocument.new()
+		var st := GLTFState.new()
+		err = doc.append_from_file(path, st)
+		if err == OK:
+			scene = doc.generate_scene(st)
+	if scene == null and ResourceLoader.exists(path):
+		var res: Resource = load(path)
+		if res is PackedScene:
+			var inst: Node = (res as PackedScene).instantiate()
+			if inst != null:
+				inst.name = path.get_file().get_basename()
+				scene = inst
 	if scene == null:
-		push_error("Neon Dash: failed to generate scene for %s" % path)
+		push_error("Neon Dash: failed to load GLB %s (err=%d)" % [path, err])
 		_asset_cache[path] = null
 		return null
 	_asset_cache[path] = scene
@@ -1079,7 +1088,7 @@ func _setup_audio() -> void:
 		var p := AudioStreamPlayer.new()
 		p.name = "SFX_" + n
 		p.bus = "Sfx"
-		var wav: AudioStreamWAV = AudioStreamWAV.load_from_file("res://audio/sfx/%s.wav" % n)
+		var wav: AudioStreamWAV = _load_wav_res("res://audio/sfx/%s.wav" % n)
 		if wav != null:
 			p.stream = wav
 			p.volume_db = float(vols.get(n, -6.0))
@@ -1094,7 +1103,7 @@ func _setup_audio() -> void:
 		var p2 := AudioStreamPlayer.new()
 		p2.name = "SFX2_" + str(n2)
 		p2.bus = "Sfx"
-		var wav2: AudioStreamWAV = AudioStreamWAV.load_from_file("res://audio/sfx/%s.wav" % str(n2))
+		var wav2: AudioStreamWAV = _load_wav_res("res://audio/sfx/%s.wav" % str(n2))
 		if wav2 != null:
 			p2.stream = wav2
 			p2.volume_db = float(vols_new.get(n2, -6.0))
@@ -1173,10 +1182,34 @@ func play_sfx(n: String) -> void:
 
 # ============================================================ audio settings / bgm sectors
 
+# Load a WAV from res://: desktop reads the raw .wav with load_from_file; in an
+# exported PCK the raw file is absent, so fall back to the imported resource.
+func _load_wav_res(path: String) -> AudioStreamWAV:
+	var st: AudioStreamWAV = null
+	if FileAccess.file_exists(path):
+		st = AudioStreamWAV.load_from_file(path)
+	if st == null and ResourceLoader.exists(path):
+		var res: Resource = load(path)
+		if res is AudioStreamWAV:
+			st = res as AudioStreamWAV
+	return st
+
+
+func _load_ogg_res(path: String) -> AudioStreamOggVorbis:
+	var st: AudioStreamOggVorbis = null
+	if FileAccess.file_exists(path):
+		st = AudioStreamOggVorbis.load_from_file(path)
+	if st == null and ResourceLoader.exists(path):
+		var res: Resource = load(path)
+		if res is AudioStreamOggVorbis:
+			st = res as AudioStreamOggVorbis
+	return st
+
+
 func _setup_audio_bgm() -> void:
 	_bgm_streams.clear()
 	for key_path in [["sector1", "res://audio/music/neon_dash_bgm.ogg"], ["sector2", "res://audio/music/neon_dash_bgm_sector2.ogg"], ["sector3", "res://audio/music/neon_dash_bgm_sector3.ogg"]]:
-		var st: AudioStreamOggVorbis = AudioStreamOggVorbis.load_from_file(str(key_path[1]))
+		var st: AudioStreamOggVorbis = _load_ogg_res(str(key_path[1]))
 		if st != null:
 			st.loop = true
 			_bgm_streams[str(key_path[0])] = st

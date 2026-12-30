@@ -7,6 +7,9 @@ Godot 4.8（Forward+）的 3D 霓虹跑酷小游戏：3 车道、600m 直线赛�
 > **运行环境**：Godot **4.8-stable**（标准版，Windows）。克隆仓库后 `.godot/` 编辑器缓存不会随仓库分发，首次打开会自动重新导入（`tools/godot/` 里的 Godot 可执行文件也不入库，请自行下载放到该目录或加入 PATH）。
 > **音频说明**：`audio/voice/` 的人声为游戏用合成配音（参考音色来自 BreezeBlue 音色库公开试听页），仅供本机个人游玩，请勿单独对外分发或商用。
 > **License**：MIT（见 [`LICENSE`](LICENSE)）。
+> **▶ 在线试玩（网页版）**：<https://aizenhi.github.io/neon-dash/> —— 同一份源码 Godot Web 导出（WebGL2），打开即玩。
+>
+> **网页版说明**：Web 导出（`export_presets.cfg` 的 `Web` 预设，`build/web/`，不入库）走 Compatibility / WebGL2 渲染；网页环境没有系统字体，因此仓库打包了 Noto Sans SC（`fonts/NotoSansSC-*.otf`，OFL）作为 ZCOOL / Orbitron 的缺字回退与 `SystemFont` 的第一顺位替代；导出包（PCK）里没有原始 `.glb/.wav/.ogg/.png`，运行时加载函数（`scripts/main.gd` 的 `_load_glb` / `_load_wav_res` / `_load_ogg_res`、`scripts/voice_mgr.gd` 的 `load_stream`、`scripts/ui.gd` 的 `_portrait`）在原始文件读不到时自动回退到 `ResourceLoader.load()` 读取导入后的资源，桌面版行为不变。
 
 > **第 1 轮深修（2026-12-27）新增**：6 人角色阵容 + 选角台 + 自定义字体（Orbitron / ZCOOL KuaiLe）+ 角色数值修正 + 头像与 6 个角色 GLB + 选角相关自测与截图。详见 §2.6、§3、§6。
 >
@@ -139,6 +142,8 @@ neon-dash/
 ├─ README.md
 └─ logs/                     # 自测 / 截图 / 探针报告（logs/*.json 入库；*.log 已 .gitignore，仅本地保留）
 ```
+
+> **网页版发布**：`build/web/`（`godot --export-release "Web" build/web/index.html` 的产物，已 `.gitignore` 不入 main）被发布到本仓库的 `gh-pages` 分支根目录，由 GitHub Pages 提供在线试玩：<https://aizenhi.github.io/neon-dash/>。
 
 资源位置：仓库根目录 `neon-dash/`（即本目录）。文档中的「构建机」指实际运行 Godot / 音频脚本的机器（可以是本机，也可以是远端构建机）。
 

@@ -238,11 +238,16 @@ func _portrait(id: String) -> Texture2D:
 	if _portrait_cache.has(id):
 		return _portrait_cache[id]
 	var tex: Texture2D = null
-	var path: String = ProjectSettings.globalize_path(Cfg.hero_portrait_path(id))
+	var rpath: String = Cfg.hero_portrait_path(id)
+	var path: String = ProjectSettings.globalize_path(rpath)
 	if FileAccess.file_exists(path):
 		var img: Image = Image.load_from_file(path)
 		if img != null and not img.is_empty():
 			tex = ImageTexture.create_from_image(img)
+	if tex == null and ResourceLoader.exists(rpath):
+		var res: Resource = load(rpath)
+		if res is Texture2D:
+			tex = res as Texture2D
 	_portrait_cache[id] = tex
 	return tex
 

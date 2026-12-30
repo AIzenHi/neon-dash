@@ -21,3 +21,6 @@ logs/probe_audio.log
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Web / desktop export output (published to gh-pages; not tracked on main)
+build/
